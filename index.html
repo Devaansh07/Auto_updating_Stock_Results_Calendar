@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Stock Results Calendar</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --bg-color: #f4f6f9;
+  --card-bg: #ffffff;
+  --text-color: #1f2933;
+  --muted-text: #6b7280;
+  --border-color: #e5e7eb;
+  --accent: #2563eb;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  padding: 40px 20px;
+}
+
+.table-card {
+  width: 100%;
+  max-width: 900px;
+  background-color: var(--card-bg);
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+  padding: 24px;
+}
+
+.table-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 16px;
+  color: var(--accent);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+thead {
+  background-color: #f9fafb;
+}
+
+th, td {
+  padding: 14px 12px;
+  text-align: left;
+  font-size: 0.95rem;
+}
+
+th {
+  color: var(--muted-text);
+  border-bottom: 2px solid var(--border-color);
+}
+
+td {
+  border-bottom: 1px solid var(--border-color);
+}
+
+tbody tr:hover {
+  background-color: #f1f5f9;
+}
+
+/* Badges */
+.badge {
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.badge.result {
+  background-color: #dcfce7;
+  color: #166534;
+}
+
+.badge.split {
+  background-color: #ffedd5;
+  color: #9a3412;
+}
+
+@media (max-width: 768px) {
+  .table-card {
+    padding: 16px;
+  }
+
+  th, td {
+    font-size: 0.85rem;
+    padding: 10px 8px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<main>
+  <div class="table-card">
+    <div class="table-title">Stock Events (Auto Updated)</div>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Date</th>
+          <th>Stock Name</th>
+          <th>Script</th>
+          <th>Event</th>
+          <th>Details</th>
+        </tr>
+      </thead>
+      <tbody id="stockTableBody"></tbody>
+    </table>
+  </div>
+</main>
+
+<script>
+async function loadStockEvents() {
+  try {
+    const res = await fetch("stock_results.json");
+    const data = await res.json();
+
+    const tbody = document.getElementById("stockTableBody");
+    tbody.innerHTML = "";
+
+    data.forEach(row => {
+      const badgeClass = row.event === "Split" ? "split" : "result";
+
+      const tr = document.createElement("tr");
+      tr.innerHTML = `
+        <td>${row.date}</td>
+        <td>${row.company}</td>
+        <td>${row.script}</td>
+        <td><span class="badge ${badgeClass}">${row.event}</span></td>
+        <td>${row.details}</td>
+      `;
+      tbody.appendChild(tr);
+    });
+
+  } catch (err) {
+    console.error("Failed to load stock events:", err);
+  }
+}
+
+loadStockEvents();
+</script>
+
+</body>
+</html>
