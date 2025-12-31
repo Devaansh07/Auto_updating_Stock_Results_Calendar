@@ -1,0 +1,233 @@
+[
+  {
+    "date": "02-01-2026",
+    "company": "Multi Commodity Exchange of India Ltd. (MCX)",
+    "script": "MCX",
+    "event": "Split",
+    "details": "Split Ratio 1:5"
+  },
+  {
+    "date": "12-01-2026",
+    "company": "HCL Technologies Ltd. (HCLTECH)",
+    "script": "HCLTECH",
+    "event": "Stock Results",
+    "details": "Q3 2026"
+  },
+  {
+    "date": "12-01-2026",
+    "company": "Tata Consultancy Services Ltd. (TCS)",
+    "script": "TCS",
+    "event": "Stock Results",
+    "details": "Q3 2026"
+  },
+  {
+    "date": "13-01-2026",
+    "company": "ICICI Lombard General Insurance Co. Ltd. (ICICIGI)",
+    "script": "ICICIGI",
+    "event": "Stock Results",
+    "details": "Q3 2026"
+  },
+  {
+    "date": "13-01-2026",
+    "company": "ICICI Prudential Life Insurance Co. Ltd. (ICICIPRULI)",
+    "script": "ICICIPRULI",
+    "event": "Stock Results",
+    "details": "Q3 2026"
+  },
+  {
+    "date": "14-01-2026",
+    "company": "Infosys Ltd. (INFY)",
+    "script": "INFY",
+    "event": "Stock Results",
+    "details": "Q3 2026"
+  },
+  {
+    "date": "14-01-2026",
+    "company": "HDFC Asset Management Co. Ltd. (HDFCAMC)",
+    "script": "HDFCAMC",
+    "event": "Stock Results",
+    "details": "Q3 2026"
+  },
+  {
+    "date": "14-01-2026",
+    "company": "Kotak Mahindra Bank Ltd. (KOTAKBANK)",
+    "script": "KOTAKBANK",
+    "event": "Split",
+    "details": "Split Ratio 1:5"
+  },
+  {
+    "date": "15-01-2026",
+    "company": "Angel One Ltd. (ANGELONE)",
+    "script": "ANGELONE",
+    "event": "Stock Results",
+    "details": "Q3 2026"
+  },
+  {
+    "date": "17-01-2026",
+    "company": "ICICI Bank Ltd. (ICICIBANK)",
+    "script": "ICICIBANK",
+    "event": "Stock Results",
+    "details": "Q3 2026"
+  },
+  {
+    "date": "17-01-2026",
+    "company": "HDFC Bank Ltd. (HDFCBANK)",
+    "script": "HDFCBANK",
+    "event": "Stock Results",
+    "details": "Q3 2026"
+  },
+  {
+    "date": "21-01-2026",
+    "company": "Dr. Reddy's Laboratories Ltd. (DRREDDY)",
+    "script": "DRREDDY",
+    "event": "Stock Results",
+    "details": "Q3 2026"
+  },
+  {
+    "date": "22-01-2026",
+    "company": "Coforge Ltd. (COFORGE)",
+    "script": "COFORGE",
+    "event": "Stock Results",
+    "details": "Q3 2026"
+  },
+  {
+    "date": "22-01-2026",
+    "company": "Mphasis Ltd. (MPHASIS)",
+    "script": "MPHASIS",
+    "event": "Stock Results",
+    "details": "Q3 2026"
+  },
+  {
+    "date": "22-01-2026",
+    "company": "Computer Age Management Services Ltd. (CAMS)",
+    "script": "CAMS",
+    "event": "Stock Results",
+    "details": "Q3 2026"
+  },
+  {
+    "date": "22-01-2026",
+    "company": "Cyient Ltd. (CYIENT)",
+    "script": "CYIENT",
+    "event": "Stock Results",
+    "details": "Q3 2026"
+  },
+  {
+    "date": "23-01-2026",
+    "company": "JSW Steel Ltd. (JSWSTEEL)",
+    "script": "JSWSTEEL",
+    "event": "Stock Results",
+    "details": "Q3 2026"
+  },
+  {
+    "date": "23-01-2026",
+    "company": "Cipla Ltd. (CIPLA)",
+    "script": "CIPLA",
+    "event": "Stock Results",
+    "details": "Q3 2026"
+  },
+  {
+    "date": "24-01-2026",
+    "company": "UltraTech Cement Ltd. (ULTRACEMCO)",
+    "script": "ULTRACEMCO",
+    "event": "Stock Results",
+    "details": "Q3 2026"
+  },
+  {
+    "date": "27-01-2026",
+    "company": "Asian Paints Ltd. (ASIANPAINT)",
+    "script": "ASIANPAINT",
+    "event": "Stock Results",
+    "details": "Q3 2026"
+  },
+  {
+    "date": "29-01-2026",
+    "company": "Dabur India Ltd. (DABUR)",
+    "script": "DABUR",
+    "event": "Stock Results",
+    "details": "Q3 2026"
+  },
+  {
+    "date": "29-01-2026",
+    "company": "Blue Star Ltd. (BLUESTARCO)",
+    "script": "BLUESTARCO",
+    "event": "Stock Results",
+    "details": "Q3 2026"
+  },
+  {
+    "date": "30-01-2026",
+    "company": "Nestle India Ltd. (NESTLEIND)",
+    "script": "NESTLEIND",
+    "event": "Stock Results",
+    "details": "Q3 2026"
+  },
+  {
+    "date": "30-01-2026",
+    "company": "Exide Industries Ltd. (EXIDEIND)",
+    "script": "EXIDEIND",
+    "event": "Stock Results",
+    "details": "Q3 2026"
+  },
+  {
+    "date": "31-01-2026",
+    "company": "IDFC First Bank Ltd. (IDFCFIRSTB)",
+    "script": "IDFCFIRSTB",
+    "event": "Stock Results",
+    "details": "Q3 2026"
+  },
+  {
+    "date": "04-02-2026",
+    "company": "NHPC Ltd. (NHPC)",
+    "script": "NHPC",
+    "event": "Stock Results",
+    "details": "Q3 2026"
+  },
+  {
+    "date": "06-02-2026",
+    "company": "Bosch Ltd. (BOSCHLTD)",
+    "script": "BOSCHLTD",
+    "event": "Stock Results",
+    "details": "Q3 2026"
+  },
+  {
+    "date": "06-02-2026",
+    "company": "Shree Cement Ltd. (SHREECEM)",
+    "script": "SHREECEM",
+    "event": "Stock Results",
+    "details": "Q3 2026"
+  },
+  {
+    "date": "11-02-2026",
+    "company": "Mahindra & Mahindra Ltd. (M&M)",
+    "script": "M&M",
+    "event": "Stock Results",
+    "details": "Q3 2026"
+  },
+  {
+    "date": "11-02-2026",
+    "company": "Max Financial Services Ltd. (MFSL)",
+    "script": "MFSL",
+    "event": "Stock Results",
+    "details": "Q3 2026"
+  },
+  {
+    "date": "12-02-2026",
+    "company": "Hindalco Industries Ltd. (HINDALCO)",
+    "script": "HINDALCO",
+    "event": "Stock Results",
+    "details": "Q3 2026"
+  },
+  {
+    "date": "13-02-2026",
+    "company": "Kfin Technologies Ltd. (KFINTECH)",
+    "script": "KFINTECH",
+    "event": "Stock Results",
+    "details": "Q3 2026"
+  },
+  {
+    "date": "19-02-2026",
+    "company": "ABB India Ltd. (ABB)",
+    "script": "ABB",
+    "event": "Stock Results",
+    "details": "Q3 2026"
+  }
+]
